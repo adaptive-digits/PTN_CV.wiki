@@ -16,3 +16,29 @@ support@adaptivedigits.com
 * Let us guide you through alternate digital strategies and solutions.
 * We provide services and support for legacy, runoff, ERM, non-profits and swim, bike & run events and organizations. Specialist in photo and video applications.
 * Recently integrated dB and calendar App/s into website. The entire process is streamlined; providing content to members/users quickly & efficient. Full mobile and web functionality.
+
+### Claims Technical | Loss Administration/NJ Statute (Insurance Co. Insolvencies)
+New Jersey PLIGA
+● Concluded Lumbermens/Kemper Ins. Co. complex loss program. ● Resolved $2.1M environmental property exposure for $1.2M.
+### Senior Claims Specialist | Global Operations/Runoff Portfolio
+AXA LM, Inc., NYC
+2013-2016
+2005-2010
+● Reduced pending below 1,000, which historically averaged 1,500/yr. Loss reserves went from $60 million when hired to under $30 million, triggering removal of account from the US. Achieved by:
+● Managed five multi-disciplinary team audits over six-month period spanning multiple office locations and several departments. Designed and improved process from inception to conclusion. Cedants include: Chubb, C&F, Allianz, Nationwide, CNA, Hanover and HIC (receivership).
+● Negotiated funding agreements between ceding company and major reinsurers for exposures in excess of $35 million. Result: $700,000 payment reduction and prepared the foundation for similar agreements.
+● Compromised several mass tort losses yielding over $125,000 in reduced payouts. Identified flawed treaty cessions. Outcome: $400,000 cost savings. Commuted contracts for $280,000 and $500K.
+● Reduced loss reserves by $10 million and pending by 250 in single year. Concluded several large asbestos and hazardous waste (excess of $500K) exposures over consecutive quarters.
+Director, Business Development | & Interim Project Manager 2004 ECC Inc., NJ
+● Developed niche marketing plan and strategy focusing on the insurance industry and conducted office expansion feasibility study.
+● Prepared compliance reports (soil and groundwater).
+### Toxic Tort & Environmental General Adjuster/NY State Liquidation Bureau Account
+GAB Robins, NYC
+2002-2004
+● TPA firm retained by NY State Liquidation Bureau to handle Reliance Insurance Company in Liquidation account. Sole technician in program with massive portfolio of asbestos, lead paint and toxic tort claims.
+● Efficient, expedient and saved $50K+ on Pb (lead) paint injury (BI) cases on eve of trial.
+● Quickly reduced massive pending. Exceeded monthly and quarterly revenue goals during tenure.
+### Account Executive | Claims and Accounting
+CNA, Monmouth Junction, NJ
+● Recovered $5 million within sixty days of billing under special risk treaty.
+● Supervised four-phase audit concerning $35 million balance owed. Concluded under global settlement.
