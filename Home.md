@@ -24,16 +24,14 @@ New Jersey PLIGA 2013-2016
 
 ### Senior Claims Specialist | Global Operations/Runoff Portfolio
 AXA LM, Inc., NYC  2005-2010
-Reduced pending below 1,000, which historically averaged 1,500/yr. 
-Loss reserves went from $60 million when hired to under $30 million, triggering removal of account from the US. 
+* Reduced pending below 1,000, which historically averaged 1,500/yr. 
+* Loss reserves went from 0 million when hired to under 0 million, triggering removal of account from the US. Achieved by:
+* Managed five multi-disciplinary team audits over six-month period spanning multiple office locations and several departments. 
 
-Achieved by:
-Managed five multi-disciplinary team audits over six-month period spanning multiple office locations and several departments. 
-
-Designed and improved process from inception to conclusion. Cedants include: Chubb, C&F, Allianz, Nationwide, CNA, Hanover and HIC (receivership).
-Negotiated funding agreements between ceding company and major reinsurers for exposures in excess of $35 million. Result: $700,000 payment reduction and prepared the foundation for similar agreements.
-Compromised several mass tort losses yielding over $125,000 in reduced payouts. Identified flawed treaty cessions. Outcome: $400,000 cost savings. Commuted contracts for $280,000 and $500K.
-Reduced loss reserves by $10 million and pending by 250 in single year. Concluded several large asbestos and hazardous waste (excess of $500K) exposures over consecutive quarters.
+* Designed and improved process from inception to conclusion. Cedants include: Chubb, C&F, Allianz, Nationwide, CNA, Hanover and HIC (receivership).
+* Negotiated funding agreements between ceding company and major reinsurers for exposures in excess of 5 million. Result: 00,000 payment reduction and prepared the foundation for similar agreements.
+* Compromised several mass tort losses yielding over 25,000 in reduced payouts. Identified flawed treaty cessions. Outcome: 00,000 cost savings. Commuted contracts for 80,000 and 00K.
+* Reduced loss reserves by 0 million and pending by 250 in single year. Concluded several large asbestos and hazardous waste (excess of 00K) exposures over consecutive quarters.
 
 ### Director, Business Development | & Interim Project Manager 
 ECC Inc., NJ 2004
