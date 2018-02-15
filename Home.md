@@ -38,6 +38,6 @@ GAB Robins, NYC  2002-2004
 * Efficient, expedient and saved 0K+ on Pb (lead) paint injury (BI) cases on eve of trial.
 * Quickly reduced massive pending. Exceeded monthly and quarterly revenue goals during tenure.
 ### Account Executive | Claims and Accounting
-CNA, Monmouth Junction, NJ
+CNA, Monmouth Junction, NJ 2001 and prior
 * Recovered  million within sixty days of billing under special risk treaty.
 * Supervised four-phase audit concerning 5 million balance owed. Concluded under global settlement.
