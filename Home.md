@@ -29,8 +29,8 @@ Negotiated funding agreements between ceding company and major reinsurers for ex
 Compromised several mass tort losses yielding over $125,000 in reduced payouts. Identified flawed treaty cessions. Outcome: $400,000 cost savings. Commuted contracts for $280,000 and $500K.
 Reduced loss reserves by $10 million and pending by 250 in single year. Concluded several large asbestos and hazardous waste (excess of $500K) exposures over consecutive quarters.
 Director, Business Development | & Interim Project Manager 2004 ECC Inc., NJ
-Developed niche marketing plan and strategy focusing on the insurance industry and conducted office expansion feasibility study.
-Prepared compliance reports (soil and groundwater).
+* Developed niche marketing plan and strategy focusing on the insurance industry and conducted office expansion feasibility study.
+* Prepared compliance reports (soil and groundwater).
 ### Toxic Tort & Environmental General Adjuster/NY State Liquidation Bureau Account
 GAB Robins, NYC  2002-2004
 * TPA firm retained by NY State Liquidation Bureau to handle Reliance Insurance Company in Liquidation account. 
