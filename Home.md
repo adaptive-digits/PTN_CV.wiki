@@ -10,7 +10,7 @@ support@adaptivedigits.com
 ## Experience
 ***
 ### Digital Transformation Evangelist | Practical, Efficient & Responsive 
-Mobile and Web Alternatives, Remote
+[Mobile and Web Alternatives, Remote](https://www.linkedin.com/in/pnevinsdigitalcontent/)
 2010- Present
 * Subject Matter Experts (SMEs) relying on legacy systems and limited applications must evaluate and implement new workflows.
 * Let us guide you through alternate digital strategies and solutions.
