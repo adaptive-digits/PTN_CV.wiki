@@ -19,8 +19,8 @@ support@adaptivedigits.com
 
 ### Claims Technical | Loss Administration/NJ Statute (Insurance Co. Insolvencies)
 New Jersey PLIGA 2013-2016
-Concluded Lumbermens/Kemper Ins. Co. complex loss program 
-Resolved $2.1M environmental property exposure for $1.2M
+* Concluded Lumbermens/Kemper Ins. Co. complex loss program 
+* Resolved .1M environmental property exposure for .2M
 ### Senior Claims Specialist | Global Operations/Runoff Portfolio
 AXA LM, Inc., NYC  2005-2010
 Reduced pending below 1,000, which historically averaged 1,500/yr. Loss reserves went from $60 million when hired to under $30 million, triggering removal of account from the US. Achieved by:
@@ -39,5 +39,5 @@ Efficient, expedient and saved $50K+ on Pb (lead) paint injury (BI) cases on eve
 Quickly reduced massive pending. Exceeded monthly and quarterly revenue goals during tenure.
 ### Account Executive | Claims and Accounting
 CNA, Monmouth Junction, NJ
-Recovered $5 million within sixty days of billing under special risk treaty.
-Supervised four-phase audit concerning $35 million balance owed. Concluded under global settlement.
+* Recovered  million within sixty days of billing under special risk treaty.
+* Supervised four-phase audit concerning 5 million balance owed. Concluded under global settlement.
