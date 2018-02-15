@@ -21,10 +21,16 @@ support@adaptivedigits.com
 New Jersey PLIGA 2013-2016
 * Concluded Lumbermens/Kemper Ins. Co. complex loss program 
 * Resolved .1M environmental property exposure for .2M
+
 ### Senior Claims Specialist | Global Operations/Runoff Portfolio
 AXA LM, Inc., NYC  2005-2010
-Reduced pending below 1,000, which historically averaged 1,500/yr. Loss reserves went from $60 million when hired to under $30 million, triggering removal of account from the US. Achieved by:
-Managed five multi-disciplinary team audits over six-month period spanning multiple office locations and several departments. Designed and improved process from inception to conclusion. Cedants include: Chubb, C&F, Allianz, Nationwide, CNA, Hanover and HIC (receivership).
+Reduced pending below 1,000, which historically averaged 1,500/yr. 
+Loss reserves went from $60 million when hired to under $30 million, triggering removal of account from the US. 
+
+Achieved by:
+Managed five multi-disciplinary team audits over six-month period spanning multiple office locations and several departments. 
+
+Designed and improved process from inception to conclusion. Cedants include: Chubb, C&F, Allianz, Nationwide, CNA, Hanover and HIC (receivership).
 Negotiated funding agreements between ceding company and major reinsurers for exposures in excess of $35 million. Result: $700,000 payment reduction and prepared the foundation for similar agreements.
 Compromised several mass tort losses yielding over $125,000 in reduced payouts. Identified flawed treaty cessions. Outcome: $400,000 cost savings. Commuted contracts for $280,000 and $500K.
 Reduced loss reserves by $10 million and pending by 250 in single year. Concluded several large asbestos and hazardous waste (excess of $500K) exposures over consecutive quarters.
