@@ -22,7 +22,7 @@ support@adaptivedigits.com
 * Resolved .1M environmental property exposure for .2M
 
 ### Senior Claims Specialist | Global Operations/Runoff Portfolio
-AXA LM, Inc., NYC | _**2005-2010**_
+[AXA LM, NYC](https://www.axa-lm.com) | _**2005-2010**_
 * Reduced pending below 1,000, which historically averaged 1,500/yr. 
 * Loss reserves went from 0 million when hired to under 0 million, triggering removal of account from the US. Achieved by:
 * Managed five multi-disciplinary team audits over six-month period spanning multiple office locations and several departments. 
