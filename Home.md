@@ -33,7 +33,7 @@ AXA LM, Inc., NYC | _**2005-2010**_
 * Reduced loss reserves by 0 million and pending by 250 in single year. Concluded several large asbestos and hazardous waste (excess of 00K) exposures over consecutive quarters.
 
 ### Director, Business Development | & Interim Project Manager 
-ECC Inc., NJ 2004
+ECC Inc., NJ | _**2004**_
 * Developed niche marketing plan and strategy focusing on the insurance industry and conducted office expansion feasibility study.
 * Prepared compliance reports (soil and groundwater).
 ### Toxic Tort & Environmental General Adjuster/NY State Liquidation Bureau Account
