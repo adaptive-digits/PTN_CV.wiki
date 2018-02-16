@@ -10,8 +10,7 @@ support@adaptivedigits.com
 ## Experience
 ***
 ### Digital Transformation Evangelist | Practical, Efficient & Responsive 
-[Mobile and Web Alternatives, Remote](https://www.linkedin.com/in/pnevinsdigitalcontent/)
-2010- Present
+[Mobile and Web Alternatives, Remote](https://www.linkedin.com/in/pnevinsdigitalcontent/) | **_2010- Present_**
 * Subject Matter Experts (SMEs) relying on legacy systems and limited applications must evaluate and implement new workflows.
 * Let us guide you through alternate digital strategies and solutions.
 * We provide services and support for legacy, runoff, ERM, non-profits and swim, bike & run events and organizations. Specialist in photo and video applications.
@@ -44,6 +43,6 @@ GAB Robins, NYC  2002-2004
 * Efficient, expedient and saved 0K+ on Pb (lead) paint injury (BI) cases on eve of trial.
 * Quickly reduced massive pending. Exceeded monthly and quarterly revenue goals during tenure.
 ### Account Executive | Claims and Accounting |                                                    
-CNA, Monmouth Junction, NJ 2001 and prior
+CNA, Monmouth Junction, NJ | _2001 and prior_
 * Recovered  million within sixty days of billing under special risk treaty.
 * Supervised four-phase audit concerning 5 million balance owed. Concluded under global settlement.
