@@ -37,12 +37,12 @@ ECC Inc., NJ | _**2004**_
 * Developed niche marketing plan and strategy focusing on the insurance industry and conducted office expansion feasibility study.
 * Prepared compliance reports (soil and groundwater).
 ### Toxic Tort & Environmental General Adjuster/NY State Liquidation Bureau Account
-GAB Robins, NYC  2002-2004
+GAB Robins, NYC | _**2002-2004**_
 * TPA firm retained by NY State Liquidation Bureau to handle Reliance Insurance Company in Liquidation account. 
 * Sole technician in program with massive portfolio of asbestos, lead paint and toxic tort claims.
 * Efficient, expedient and saved 0K+ on Pb (lead) paint injury (BI) cases on eve of trial.
 * Quickly reduced massive pending. Exceeded monthly and quarterly revenue goals during tenure.
-### Account Executive | Claims and Accounting |                                                    
-CNA, Monmouth Junction, NJ | _2001 and prior_
+### Account Executive | Claims and Accounting                                                  
+CNA, Monmouth Junction, NJ | _**2001 and prior_**
 * Recovered  million within sixty days of billing under special risk treaty.
 * Supervised four-phase audit concerning 5 million balance owed. Concluded under global settlement.
