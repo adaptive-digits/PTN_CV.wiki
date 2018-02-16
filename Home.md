@@ -17,7 +17,7 @@ support@adaptivedigits.com
 * Recently integrated dB and calendar App/s into website. The entire process is streamlined; providing content to members/users quickly & efficient. Full mobile and web functionality.
 
 ### Claims Technical | Loss Administration/NJ Statute (Insurance Co. Insolvencies)
-New Jersey PLIGA 2013-2016
+New Jersey PLIGA | _**2013-2016**_
 * Concluded Lumbermens/Kemper Ins. Co. complex loss program 
 * Resolved .1M environmental property exposure for .2M
 
