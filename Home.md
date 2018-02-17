@@ -13,7 +13,7 @@ support@adaptivedigits.com
 [Mobile and Web Alternatives, Remote](https://www.linkedin.com/in/pnevinsdigitalcontent/) | **_2010- Present_**
 * Subject Matter Experts (SMEs) relying on legacy systems and limited applications must evaluate and implement new workflows.
 * Let us guide you through alternate digital strategies and solutions.
-* We provide services and support for legacy, runoff, ERM, non-profits and swim, bike & run events and organizations. Specialist in photo and video applications.
+* Services and support for legacy, runoff, ERM, non-profits and swim, bike & run events and organizations. Specialist in photo and video applications.
 * Recently integrated dB and calendar App/s into website. The entire process is streamlined; providing content to members/users quickly & efficient. Full mobile and web functionality.
 
 ### Claims Technical | Loss Administration: NJ Statute [Insurance Co. Insolvencies]
